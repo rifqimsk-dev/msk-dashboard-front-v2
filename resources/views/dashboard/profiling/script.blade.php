@@ -78,8 +78,8 @@
             // delay minimal biar shimmer kelihatan smooth
             await new Promise((r) => setTimeout(r, 400));
 
-            valueEl.innerText = formatSmartNumber(data.total_entry ?? 0);
-            beforeValueEl.innerText = formatSmartNumber(data.total_entry_sebelumnya ?? 0);
+            valueEl.innerText = data.total_entry ?? 0;
+            beforeValueEl.innerText = data.total_entry_sebelumnya ?? 0;
             const current = data.total_entry;
             const previous = data.total_entry_sebelumnya;
 
@@ -109,7 +109,7 @@
                 trendIcon.classList.add("fa-chart-line");
             }
             
-            unitEntryPercent.innerText = formatSmartNumber(percent.toFixed(2)) + "%";
+            unitEntryPercent.innerText = percent.toFixed(2) + "%";
 
 
         } catch (err) {

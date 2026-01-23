@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\TotalEntryController;
 use Mews\Captcha\Facades\Captcha;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
